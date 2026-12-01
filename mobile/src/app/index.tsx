@@ -81,7 +81,7 @@ export default function HomeScreen() {
           CHỨC NĂNG CHÍNH
         </Text>
 
-        {/* Chức năng giấu tin */}
+        {/* Giấu tin */}
         <Pressable
           style={({ pressed }) => [
             styles.featureCard,
@@ -104,7 +104,7 @@ export default function HomeScreen() {
           <Text style={styles.arrow}>›</Text>
         </Pressable>
 
-        {/* Chức năng khôi phục */}
+        {/* Khôi phục */}
         <Pressable
           style={({ pressed }) => [
             styles.featureCard,
@@ -127,7 +127,7 @@ export default function HomeScreen() {
           <Text style={styles.arrow}>›</Text>
         </Pressable>
 
-        {/* Chức năng so sánh ảnh */}
+        {/* So sánh ảnh */}
         <Pressable
           style={({ pressed }) => [
             styles.featureCard,
@@ -150,7 +150,30 @@ export default function HomeScreen() {
           <Text style={styles.arrow}>›</Text>
         </Pressable>
 
-        {/* Kiểm tra RNG bảo mật tạm thời */}
+        {/* Quản lý khóa */}
+        <Pressable
+          style={({ pressed }) => [
+            styles.featureCard,
+            pressed && styles.cardPressed,
+          ]}
+          onPress={() => router.push('/keys' as any)}
+        >
+          <Text style={styles.featureIcon}>🔑</Text>
+
+          <View style={styles.featureInfo}>
+            <Text style={styles.featureTitle}>
+              Quản lý khóa
+            </Text>
+
+            <Text style={styles.featureDescription}>
+              Tạo, xem và chia sẻ Public Key bằng mã QR.
+            </Text>
+          </View>
+
+          <Text style={styles.arrow}>›</Text>
+        </Pressable>
+
+        {/* Kiểm tra RNG */}
         <View style={styles.cryptoCard}>
           <Text style={styles.cryptoTitle}>
             KIỂM TRA MÔI TRƯỜNG BẢO MẬT
